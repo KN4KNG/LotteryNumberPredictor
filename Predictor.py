@@ -22,7 +22,7 @@ while i < 10:
         "3rd_number": [randint(1, 70) for _ in range(100)],
         "4th_number": [randint(1, 70) for _ in range(100)],
         "5th_number": [randint(1, 70) for _ in range(100)],
-        "6th_number": [randint(1, 25) for _ in range(100)],
+        "6th_number": [randint(1, 24) for _ in range(100)],
     })
 
     # Use the trained model to predict the next 6 numbers for each set of features
@@ -40,3 +40,4 @@ while i < 10:
     # Print the most likely set of numbers
     print(str(f"{i+1:02d}") + ". The most likely set of numbers is:", rounded_most_likely_set)
     i += 1
+
